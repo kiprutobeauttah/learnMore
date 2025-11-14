@@ -1,0 +1,523 @@
+/* W3Schools-inspired Course Layout */
+.course-layout {
+display: grid;
+grid-template-columns: 220px 1fr 200px;
+gap: 0;
+min-height: calc(100vh - 60px);
+}
+
+/* Left Sidebar - Navigation */
+.left-sidebar {
+background: #282A35;
+color: #f1f1f1;
+overflow-y: auto;
+position: sticky;
+top: 60px;
+height: calc(100vh - 60px);
+}
+
+.sidebar-header {
+padding: 20px 15px;
+background: #04AA6D;
+color: white;
+}
+
+.sidebar-header h2 {
+font-size: 1.1rem;
+margin-bottom: 5px;
+}
+
+.sidebar-header p {
+font-size: 0.85rem;
+opacity: 0.95;
+}
+
+.sidebar-menu {
+list-style: none;
+padding: 0;
+}
+
+.sidebar-menu li a {
+display: flex;
+align-items: center;
+gap: 10px;
+padding: 10px 15px;
+color: #f1f1f1;
+text-decoration: none;
+border-left: 3px solid transparent;
+transition: all 0.2s;
+font-size: 0.9rem;
+}
+
+.sidebar-menu li a:hover {
+background: #04AA6D;
+border-left-color: #fff;
+}
+
+.sidebar-menu li a.active {
+background: #04AA6D;
+border-left-color: #fff;
+font-weight: 600;
+}
+
+.sidebar-menu li a i {
+width: 18px;
+font-size: 0.9rem;
+}
+
+/* Main Content Area */
+.main-content {
+background: #fff;
+padding: 0;
+overflow-y: auto;
+}
+
+.content-wrapper {
+max-width: 900px;
+padding: 30px 40px;
+}
+
+.breadcrumb {
+padding: 15px 40px;
+background: #f1f1f1;
+color: #666;
+font-size: 0.9rem;
+border-bottom: 1px solid #e7e9eb;
+}
+
+.breadcrumb a {
+color: #04AA6D;
+text-decoration: none;
+}
+
+.breadcrumb a:hover {
+text-decoration: underline;
+}
+
+.content-header {
+padding: 30px 40px 20px;
+background: linear-gradient(135deg, #04AA6D 0%, #059862 100%);
+color: white;
+}
+
+.content-header h1 {
+font-size: 2.5rem;
+margin-bottom: 10px;
+}
+
+.hero-subtitle {
+font-size: 1.1rem;
+opacity: 0.95;
+margin-bottom: 15px;
+}
+
+.content-meta {
+display: flex;
+gap: 20px;
+font-size: 0.9rem;
+opacity: 0.9;
+}
+
+.content-meta span {
+display: flex;
+align-items: center;
+gap: 5px;
+}
+
+.content-body {
+padding: 30px 40px;
+}
+
+.content-body h2 {
+color: #282A35;
+font-size: 1.8rem;
+margin: 35px 0 15px;
+padding-bottom: 10px;
+border-bottom: 2px solid #04AA6D;
+}
+
+.content-body h3 {
+color: #282A35;
+font-size: 1.4rem;
+margin: 25px 0 12px;
+}
+
+.content-body h4 {
+color: #282A35;
+font-size: 1.1rem;
+margin: 20px 0 10px;
+}
+
+.content-body p {
+line-height: 1.8;
+margin-bottom: 15px;
+color: #333;
+}
+
+.content-body ul, .content-body ol {
+margin: 15px 0 15px 30px;
+line-height: 1.8;
+}
+
+.content-body li {
+margin-bottom: 8px;
+}
+
+/* Example Boxes - W3Schools Style */
+.example-box {
+background: #E7E9EB;
+border-left: 4px solid #04AA6D;
+margin: 25px 0;
+border-radius: 5px;
+overflow: hidden;
+}
+
+.example-header {
+background: #282A35;
+color: white;
+padding: 12px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.example-header h4 {
+font-size: 1rem;
+margin: 0;
+font-weight: 600;
+}
+
+.btn-try {
+background: #04AA6D;
+color: white;
+border: none;
+padding: 8px 18px;
+border-radius: 4px;
+cursor: pointer;
+font-size: 0.9rem;
+font-weight: 600;
+transition: background 0.3s;
+}
+
+.btn-try:hover {
+background: #059862;
+}
+
+.code-block {
+background: #282A35;
+color: #f1f1f1;
+padding: 20px;
+overflow-x: auto;
+font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+font-size: 0.95rem;
+line-height: 1.6;
+}
+
+.code-block .keyword { color: #ff79c6; font-weight: 600; }
+.code-block .string { color: #f1fa8c; }
+.code-block .comment { color: #6272a4; font-style: italic; }
+.code-block .function { color: #50fa7b; }
+.code-block .number { color: #bd93f9; }
+
+/* Output Display */
+.output-box {
+background: white;
+padding: 20px;
+border: 1px solid #ddd;
+}
+
+.output-header {
+background: #f1f1f1;
+padding: 10px 20px;
+font-weight: 600;
+margin: -20px -20px 15px;
+border-bottom: 1px solid #ddd;
+}
+
+/* Note Boxes */
+.note-box {
+padding: 20px;
+margin: 25px 0;
+border-radius: 5px;
+border-left: 6px solid;
+}
+
+.note-box.info {
+background: #d9edf7;
+border-color: #31708f;
+color: #31708f;
+}
+
+.note-box.success {
+background: #dff0d8;
+border-color: #3c763d;
+color: #3c763d;
+}
+
+.note-box.warning {
+background: #fcf8e3;
+border-color: #8a6d3b;
+color: #8a6d3b;
+}
+
+.note-box.tip {
+background: #d1ecf1;
+border-color: #0c5460;
+color: #0c5460;
+}
+
+.note-box strong {
+display: flex;
+align-items: center;
+gap: 8px;
+margin-bottom: 10px;
+font-size: 1.05rem;
+}
+
+/* Try It Yourself Editor */
+.try-editor {
+margin: 30px 0;
+border: 1px solid #ddd;
+border-radius: 5px;
+overflow: hidden;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.editor-tabs {
+display: flex;
+background: #f1f1f1;
+border-bottom: 1px solid #ddd;
+}
+
+.editor-tab {
+padding: 12px 25px;
+background: transparent;
+border: none;
+cursor: pointer;
+font-weight: 600;
+color: #666;
+border-bottom: 3px solid transparent;
+transition: all 0.3s;
+}
+
+.editor-tab.active {
+background: white;
+color: #04AA6D;
+border-bottom-color: #04AA6D;
+}
+
+.editor-content {
+background: white;
+}
+
+.editor-content textarea {
+width: 100%;
+min-height: 300px;
+padding: 20px;
+border: none;
+font-family: 'Consolas', 'Monaco', monospace;
+font-size: 0.95rem;
+line-height: 1.6;
+resize: vertical;
+background: #282A35;
+color: #f1f1f1;
+}
+
+.editor-actions {
+padding: 15px 20px;
+background: #f1f1f1;
+display: flex;
+gap: 10px;
+border-top: 1px solid #ddd;
+}
+
+.btn-run-sim, .btn-run {
+background: #04AA6D;
+color: white;
+border: none;
+padding: 10px 25px;
+border-radius: 4px;
+cursor: pointer;
+font-weight: 600;
+display: flex;
+align-items: center;
+gap: 8px;
+transition: background 0.3s;
+}
+
+.btn-run-sim:hover, .btn-run:hover {
+background: #059862;
+}
+
+.btn-reset, .btn-stop-sim {
+background: #f44336;
+color: white;
+border: none;
+padding: 10px 25px;
+border-radius: 4px;
+cursor: pointer;
+font-weight: 600;
+}
+
+/* Navigation Buttons */
+.lesson-navigation {
+display: flex;
+justify-content: space-between;
+margin: 50px 0 30px;
+padding-top: 30px;
+border-top: 2px solid #e7e9eb;
+}
+
+.nav-btn {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+padding: 12px 25px;
+background: #04AA6D;
+color: white;
+text-decoration: none;
+border-radius: 4px;
+font-weight: 600;
+transition: all 0.3s;
+}
+
+.nav-btn:hover {
+background: #059862;
+transform: translateY(-2px);
+box-shadow: 0 4px 12px rgba(4,170,109,0.3);
+}
+
+.nav-btn.prev {
+background: #555;
+}
+
+.nav-btn.prev:hover {
+background: #333;
+}
+
+/* Right Sidebar */
+.right-sidebar {
+background: #f1f1f1;
+padding: 20px 15px;
+overflow-y: auto;
+position: sticky;
+top: 60px;
+height: calc(100vh - 60px);
+}
+
+.sidebar-section {
+margin-bottom: 25px;
+}
+
+.sidebar-section h3 {
+font-size: 0.95rem;
+margin-bottom: 12px;
+color: #282A35;
+font-weight: 700;
+}
+
+.related-links a {
+display: block;
+padding: 8px 10px;
+color: #333;
+text-decoration: none;
+font-size: 0.9rem;
+border-radius: 3px;
+transition: all 0.2s;
+}
+
+.related-links a:hover {
+background: #04AA6D;
+color: white;
+padding-left: 15px;
+}
+
+.ad-placeholder {
+background: #e7e9eb;
+padding: 30px 20px;
+text-align: center;
+border-radius: 5px;
+color: #999;
+border: 2px dashed #ccc;
+}
+
+/* Course Grid */
+.course-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+margin: 30px 0;
+}
+
+.course-card {
+background: white;
+border: 1px solid #e7e9eb;
+border-radius: 8px;
+padding: 25px;
+text-decoration: none;
+color: #333;
+transition: all 0.3s;
+position: relative;
+}
+
+.course-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+border-color: #04AA6D;
+}
+
+.card-icon {
+font-size: 3rem;
+margin-bottom: 15px;
+display: block;
+}
+
+.course-card h3 {
+font-size: 1.3rem;
+margin-bottom: 10px;
+color: #282A35;
+}
+
+.course-card p {
+color: #666;
+line-height: 1.6;
+}
+
+.card-badge {
+position: absolute;
+top: 15px;
+right: 15px;
+background: #04AA6D;
+color: white;
+padding: 5px 12px;
+border-radius: 20px;
+font-size: 0.75rem;
+font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+.course-layout {
+grid-template-columns: 220px 1fr;
+}
+.right-sidebar {
+display: none;
+}
+}
+
+@media (max-width: 768px) {
+.course-layout {
+grid-template-columns: 1fr;
+}
+.left-sidebar {
+position: static;
+height: auto;
+}
+.content-wrapper,
+.content-header,
+.content-body,
+.breadcrumb {
+padding-left: 20px;
+padding-right: 20px;
+}
+}

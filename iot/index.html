@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IoT & Embedded Systems - LearnMORE</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/course.css">
+<link rel="stylesheet" href="../assets/css/learning.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="top-nav">
+<div class="nav-container">
+<div class="logo">
+<a href="../index.html"><i class="fas fa-graduation-cap"></i> <span class="logo-text">Learn<strong>MORE</strong></span></a>
+</div>
+<div class="nav-links">
+<a href="../robotics/index.html"><i class="fas fa-robot"></i> Robotics</a>
+<a href="../iot/index.html"><i class="fas fa-wifi"></i> IoT</a>
+<a href="../aerospace/index.html"><i class="fas fa-rocket"></i> Aerospace</a>
+<a href="../mobile-dev/index.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+</div>
+</div>
+</nav>
+
+<div class="course-layout">
+<aside class="left-sidebar">
+<div class="sidebar-header">
+<h2><i class="fas fa-wifi"></i> IoT</h2>
+<p>Connect Everything</p>
+</div>
+<ul class="sidebar-menu">
+<li><a href="index.html" class="active"><i class="fas fa-home"></i> Introduction</a></li>
+<li><a href="esp32.html"><i class="fas fa-microchip"></i> ESP32</a></li>
+<li><a href="arduino.html"><i class="fas fa-microchip"></i> Arduino IoT</a></li>
+<li><a href="mqtt.html"><i class="fas fa-exchange-alt"></i> MQTT</a></li>
+<li><a href="sensors.html"><i class="fas fa-thermometer"></i> Sensors</a></li>
+<li><a href="cloud.html"><i class="fas fa-cloud"></i> Cloud Platforms</a></li>
+</ul>
+</aside>
+
+<main class="main-content">
+<div class="content-header">
+<h1>IoT - Internet of Things</h1>
+<p class="hero-subtitle">Build connected devices and smart systems</p>
+<div class="content-meta">
+<span><i class="fas fa-clock"></i> 30 hours</span>
+<span><i class="fas fa-signal"></i> Intermediate</span>
+<span><i class="fas fa-users"></i> 20K+ learners</span>
+</div>
+</div>
+
+<div class="content-body">
+<div class="note-box info">
+<strong><i class="fas fa-info-circle"></i> What is IoT?</strong>
+<p>The Internet of Things connects physical devices to the internet, enabling them to collect and exchange data. By 2025, there will be over 75 billion IoT devices worldwide!</p>
+</div>
+
+<h2><i class="fas fa-sitemap"></i> IoT Architecture</h2>
+<div class="mindmap-container" id="iotMindMap"></div>
+
+<h2>Example: ESP32 Temperature Monitor</h2>
+<div class="example-box">
+<div class="example-header">
+<h4>WiFi Temperature Sensor</h4>
+<button class="btn-try">Try it Yourself »</button>
+</div>
+<div class="code-block"><span class="keyword">#include</span> <span class="string">&lt;WiFi.h&gt;</span>
+<span class="keyword">#include</span> <span class="string">&lt;DHT.h&gt;</span>
+
+<span class="keyword">const char*</span> ssid = <span class="string">"YourWiFi"</span>;
+<span class="keyword">const char*</span> password = <span class="string">"YourPassword"</span>;
+
+<span class="keyword">#define</span> DHTPIN <span class="number">4</span>
+<span class="keyword">#define</span> DHTTYPE DHT22
+
+DHT dht(DHTPIN, DHTTYPE);
+
+<span class="keyword">void</span> <span class="function">setup</span>() {
+  Serial.begin(<span class="number">115200</span>);
+  dht.begin();
+  
+  WiFi.begin(ssid, password);
+  <span class="keyword">while</span> (WiFi.status() != WL_CONNECTED) {
+    delay(<span class="number">500</span>);
+    Serial.print(<span class="string">"."</span>);
+  }
+  
+  Serial.println(<span class="string">"\nConnected!"</span>);
+  Serial.println(WiFi.localIP());
+}
+
+<span class="keyword">void</span> <span class="function">loop</span>() {
+  <span class="keyword">float</span> temp = dht.readTemperature();
+  <span class="keyword">float</span> humidity = dht.readHumidity();
+  
+  Serial.print(<span class="string">"Temp: "</span>);
+  Serial.print(temp);
+  Serial.print(<span class="string">"°C | Humidity: "</span>);
+  Serial.print(humidity);
+  Serial.println(<span class="string">"%"</span>);
+  
+  delay(<span class="number">2000</span>);
+}</div>
+</div>
+
+<h2>IoT Components</h2>
+<div class="course-grid">
+<div class="course-card" style="border-color:#3b82f6;">
+<div class="card-icon" style="color:#3b82f6;"><i class="fas fa-microchip"></i></div>
+<h3>Microcontrollers</h3>
+<p>ESP32, ESP8266, Arduino with WiFi modules</p>
+</div>
+<div class="course-card" style="border-color:#10b981;">
+<div class="card-icon" style="color:#10b981;"><i class="fas fa-thermometer"></i></div>
+<h3>Sensors</h3>
+<p>Temperature, humidity, motion, light sensors</p>
+</div>
+<div class="course-card" style="border-color:#f59e0b;">
+<div class="card-icon" style="color:#f59e0b;"><i class="fas fa-exchange-alt"></i></div>
+<h3>Protocols</h3>
+<p>WiFi, Bluetooth, MQTT, HTTP, LoRa</p>
+</div>
+<div class="course-card" style="border-color:#8b5cf6;">
+<div class="card-icon" style="color:#8b5cf6;"><i class="fas fa-cloud"></i></div>
+<h3>Cloud</h3>
+<p>AWS IoT, Firebase, ThingSpeak, Azure</p>
+</div>
+</div>
+
+<div class="cheat-sheet">
+<h3><i class="fas fa-bookmark"></i> IoT Quick Reference</h3>
+<div class="cheat-grid">
+<div class="cheat-item">
+<strong>MQTT</strong><br>
+Port: 1883<br>
+QoS: 0, 1, 2<br>
+<code>client.publish("topic", "data")</code>
+</div>
+<div class="cheat-item">
+<strong>HTTP REST</strong><br>
+Methods: GET, POST<br>
+Format: JSON<br>
+<code>http.GET("api/data")</code>
+</div>
+<div class="cheat-item">
+<strong>ESP32 WiFi</strong><br>
+<code>WiFi.begin(ssid, pass)</code><br>
+<code>WiFi.localIP()</code><br>
+<code>WiFi.status()</code>
+</div>
+<div class="cheat-item">
+<strong>Sensors</strong><br>
+DHT22: Temp/Humidity<br>
+BMP280: Pressure<br>
+PIR: Motion detection
+</div>
+</div>
+</div>
+
+<div class="lesson-navigation">
+<a href="../index.html" class="nav-btn prev"><i class="fas fa-arrow-left"></i> Home</a>
+<a href="esp32.html" class="nav-btn next">Next: ESP32 <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+</main>
+
+<aside class="right-sidebar">
+<div class="sidebar-section">
+<h3>Popular Topics</h3>
+<div class="related-links">
+<a href="esp32.html">ESP32 Tutorial</a>
+<a href="mqtt.html">MQTT Protocol</a>
+<a href="cloud.html">Cloud Platforms</a>
+</div>
+</div>
+</aside>
+</div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/mindmap.js"></script>
+<script>
+const iotData = {
+id: 'root',
+title: 'IoT System',
+children: [
+{
+id: 'devices',
+title: 'Devices',
+children: [
+{ id: 'esp32', title: 'ESP32' },
+{ id: 'arduino', title: 'Arduino' },
+{ id: 'raspberry', title: 'Raspberry Pi' }
+]
+},
+{
+id: 'comm',
+title: 'Communication',
+children: [
+{ id: 'mqtt', title: 'MQTT' },
+{ id: 'http', title: 'HTTP' },
+{ id: 'bluetooth', title: 'Bluetooth' }
+]
+},
+{
+id: 'cloud',
+title: 'Cloud',
+children: [
+{ id: 'aws', title: 'AWS IoT' },
+{ id: 'firebase', title: 'Firebase' },
+{ id: 'azure', title: 'Azure' }
+]
+},
+{
+id: 'apps',
+title: 'Applications',
+children: [
+{ id: 'home', title: 'Smart Home' },
+{ id: 'industrial', title: 'Industrial' },
+{ id: 'agriculture', title: 'Agriculture' }
+]
+}
+]
+};
+
+initMindMap('iotMindMap', iotData);
+</script>
+</body>
+</html>

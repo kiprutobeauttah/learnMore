@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Development - LearnMORE</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/course.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="top-nav">
+<div class="nav-container">
+<div class="logo">
+<a href="../index.html"><i class="fas fa-graduation-cap"></i> <span class="logo-text">Learn<strong>MORE</strong></span></a>
+</div>
+<div class="nav-links">
+<a href="../robotics/index.html"><i class="fas fa-robot"></i> Robotics</a>
+<a href="../iot/index.html"><i class="fas fa-wifi"></i> IoT</a>
+<a href="../aerospace/index.html"><i class="fas fa-rocket"></i> Aerospace</a>
+<a href="../mobile-dev/index.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+</div>
+</div>
+</nav>
+
+<div class="course-layout">
+<aside class="left-sidebar">
+<div class="sidebar-header">
+<h2><i class="fas fa-mobile-alt"></i> Mobile Dev</h2>
+<p>Build Amazing Apps</p>
+</div>
+<ul class="sidebar-menu">
+<li><a href="index.html" class="active"><i class="fas fa-home"></i> Introduction</a></li>
+<li><a href="flutter.html"><i class="fas fa-mobile"></i> Flutter</a></li>
+<li><a href="react-native.html"><i class="fab fa-react"></i> React Native</a></li>
+<li><a href="android.html"><i class="fab fa-android"></i> Android</a></li>
+<li><a href="ios.html"><i class="fab fa-apple"></i> iOS</a></li>
+</ul>
+</aside>
+
+<main class="main-content">
+<div class="content-header">
+<h1>Mobile Development</h1>
+<p class="hero-subtitle">Build native and cross-platform mobile applications</p>
+<div class="content-meta">
+<span><i class="fas fa-clock"></i> 25 hours</span>
+<span><i class="fas fa-signal"></i> Intermediate</span>
+<span><i class="fas fa-users"></i> 18K+ learners</span>
+</div>
+</div>
+
+<div class="content-body">
+<div class="note-box info">
+<strong><i class="fas fa-info-circle"></i> Mobile Development</strong>
+<p>Learn to build mobile apps for iOS and Android using modern frameworks like Flutter, React Native, and native development tools.</p>
+</div>
+
+<h2>Development Platforms</h2>
+<div class="course-grid">
+<div class="course-card" style="border-color:#3b82f6;">
+<div class="card-icon" style="color:#3b82f6;"><i class="fas fa-mobile"></i></div>
+<h3>Flutter</h3>
+<p>Google's UI toolkit for building natively compiled applications from a single codebase</p>
+<a href="flutter.html" style="color:#3b82f6; text-decoration:none; font-weight:600; margin-top:10px; display:block;">Learn Flutter →</a>
+</div>
+
+<div class="course-card" style="border-color:#61dafb;">
+<div class="card-icon" style="color:#61dafb;"><i class="fab fa-react"></i></div>
+<h3>React Native</h3>
+<p>Build mobile apps using React and JavaScript for iOS and Android</p>
+<a href="react-native.html" style="color:#61dafb; text-decoration:none; font-weight:600; margin-top:10px; display:block;">Learn React Native →</a>
+</div>
+
+<div class="course-card" style="border-color:#3ddc84;">
+<div class="card-icon" style="color:#3ddc84;"><i class="fab fa-android"></i></div>
+<h3>Android Native</h3>
+<p>Build Android apps with Kotlin and Java using Android Studio</p>
+<a href="android.html" style="color:#3ddc84; text-decoration:none; font-weight:600; margin-top:10px; display:block;">Learn Android →</a>
+</div>
+
+<div class="course-card" style="border-color:#000;">
+<div class="card-icon" style="color:#000;"><i class="fab fa-apple"></i></div>
+<h3>iOS Native</h3>
+<p>Build iOS apps with Swift and SwiftUI using Xcode</p>
+<a href="ios.html" style="color:#000; text-decoration:none; font-weight:600; margin-top:10px; display:block;">Learn iOS →</a>
+</div>
+</div>
+
+<h2>Example: Flutter Hello World</h2>
+<div class="example-box">
+<div class="example-header">
+<h4>Simple Flutter App</h4>
+</div>
+<div class="code-block"><span class="keyword">import</span> <span class="string">'package:flutter/material.dart'</span>;
+
+<span class="keyword">void</span> <span class="function">main</span>() {
+  runApp(MyApp());
+}
+
+<span class="keyword">class</span> MyApp <span class="keyword">extends</span> StatelessWidget {
+  @override
+  Widget <span class="function">build</span>(BuildContext context) {
+    <span class="keyword">return</span> MaterialApp(
+      title: <span class="string">'LearnMORE App'</span>,
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text(<span class="string">'Hello LearnMORE'</span>),
+        ),
+        body: Center(
+          child: Text(
+            <span class="string">'Welcome to Mobile Development!'</span>,
+            style: TextStyle(fontSize: <span class="number">24</span>),
+          ),
+        ),
+      ),
+    );
+  }
+}</div>
+</div>
+
+<div class="cheat-sheet">
+<h3><i class="fas fa-bookmark"></i> Mobile Dev Quick Reference</h3>
+<div class="cheat-grid">
+<div class="cheat-item">
+<strong>Flutter</strong><br>
+Language: Dart<br>
+Hot Reload: Yes<br>
+<code>flutter run</code>
+</div>
+<div class="cheat-item">
+<strong>React Native</strong><br>
+Language: JavaScript<br>
+Hot Reload: Yes<br>
+<code>npx react-native run-android</code>
+</div>
+<div class="cheat-item">
+<strong>Android</strong><br>
+Language: Kotlin/Java<br>
+IDE: Android Studio<br>
+<code>./gradlew build</code>
+</div>
+<div class="cheat-item">
+<strong>iOS</strong><br>
+Language: Swift<br>
+IDE: Xcode<br>
+<code>xcodebuild</code>
+</div>
+</div>
+</div>
+
+<div class="lesson-navigation">
+<a href="../index.html" class="nav-btn prev"><i class="fas fa-arrow-left"></i> Home</a>
+<a href="flutter.html" class="nav-btn next">Next: Flutter <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+</main>
+
+<aside class="right-sidebar">
+<div class="sidebar-section">
+<h3>Popular Topics</h3>
+<div class="related-links">
+<a href="flutter.html">Flutter Tutorial</a>
+<a href="react-native.html">React Native</a>
+<a href="android.html">Android Dev</a>
+</div>
+</div>
+</aside>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robot Sensors - LearnMORE</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/course.css">
+<link rel="stylesheet" href="../assets/css/learning.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="top-nav">
+<div class="nav-container">
+<div class="logo">
+<a href="../index.html"><i class="fas fa-graduation-cap"></i> <span class="logo-text">Learn<strong>MORE</strong></span></a>
+</div>
+<div class="nav-links">
+<a href="../robotics/index.html"><i class="fas fa-robot"></i> Robotics</a>
+<a href="../iot/index.html"><i class="fas fa-wifi"></i> IoT</a>
+<a href="../aerospace/index.html"><i class="fas fa-rocket"></i> Aerospace</a>
+<a href="../mobile-dev/index.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+</div>
+</div>
+</nav>
+
+<div class="course-layout">
+<aside class="left-sidebar">
+<div class="sidebar-header">
+<h2><i class="fas fa-robot"></i> Robotics</h2>
+<p>Build Intelligent Machines</p>
+</div>
+<ul class="sidebar-menu">
+<li><a href="index.html"><i class="fas fa-home"></i> Introduction</a></li>
+<li><a href="sensors.html" class="active"><i class="fas fa-sensor"></i> Sensors</a></li>
+<li><a href="actuators.html"><i class="fas fa-cog"></i> Actuators</a></li>
+<li><a href="kinematics.html"><i class="fas fa-project-diagram"></i> Kinematics</a></li>
+<li><a href="control-systems.html"><i class="fas fa-sliders-h"></i> Control Systems</a></li>
+</ul>
+</aside>
+
+<main class="main-content">
+<div class="content-header">
+<h1>Robot Sensors</h1>
+<p class="hero-subtitle">The eyes and ears of your robot</p>
+</div>
+
+<div class="content-body">
+<p>Sensors allow robots to perceive their environment. Learn about different sensor types and how to use them effectively.</p>
+
+<h2>Ultrasonic Sensors</h2>
+<div class="example-box">
+<div class="example-header">
+<h4>HC-SR04 Distance Measurement</h4>
+</div>
+<div class="code-block"><span class="keyword">const int</span> trigPin = <span class="number">9</span>;
+<span class="keyword">const int</span> echoPin = <span class="number">10</span>;
+
+<span class="keyword">void</span> <span class="function">setup</span>() {
+  Serial.begin(<span class="number">9600</span>);
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+}
+
+<span class="keyword">void</span> <span class="function">loop</span>() {
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(<span class="number">2</span>);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(<span class="number">10</span>);
+  digitalWrite(trigPin, LOW);
+  
+  <span class="keyword">long</span> duration = pulseIn(echoPin, HIGH);
+  <span class="keyword">float</span> distance = duration * <span class="number">0.034</span> / <span class="number">2</span>;
+  
+  Serial.print(<span class="string">"Distance: "</span>);
+  Serial.print(distance);
+  Serial.println(<span class="string">" cm"</span>);
+  
+  delay(<span class="number">500</span>);
+}</div>
+</div>
+
+<div class="lesson-navigation">
+<a href="index.html" class="nav-btn prev"><i class="fas fa-arrow-left"></i> Previous</a>
+<a href="actuators.html" class="nav-btn next">Next: Actuators <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+</main>
+
+<aside class="right-sidebar">
+<div class="sidebar-section">
+<h3>Related Topics</h3>
+<div class="related-links">
+<a href="index.html">Introduction</a>
+<a href="actuators.html">Actuators</a>
+</div>
+</div>
+</aside>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

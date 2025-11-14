@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aerospace & Drones - LearnMORE</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/course.css">
+<link rel="stylesheet" href="../assets/css/learning.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="top-nav">
+<div class="nav-container">
+<div class="logo">
+<a href="../index.html"><i class="fas fa-graduation-cap"></i> <span class="logo-text">Learn<strong>MORE</strong></span></a>
+</div>
+<div class="nav-links">
+<a href="../robotics/index.html"><i class="fas fa-robot"></i> Robotics</a>
+<a href="../iot/index.html"><i class="fas fa-wifi"></i> IoT</a>
+<a href="../aerospace/index.html"><i class="fas fa-rocket"></i> Aerospace</a>
+<a href="../mobile-dev/index.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+</div>
+</div>
+</nav>
+
+<div class="course-layout">
+<aside class="left-sidebar">
+<div class="sidebar-header">
+<h2><i class="fas fa-rocket"></i> Aerospace</h2>
+<p>Drones, Rockets & UAVs</p>
+</div>
+<ul class="sidebar-menu">
+<li><a href="index.html" class="active"><i class="fas fa-home"></i> Introduction</a></li>
+<li><a href="aerodynamics.html"><i class="fas fa-wind"></i> Aerodynamics</a></li>
+<li><a href="drone-design.html"><i class="fas fa-helicopter"></i> Drone Design</a></li>
+<li><a href="flight-dynamics.html"><i class="fas fa-plane"></i> Flight Dynamics</a></li>
+<li><a href="autopilot.html"><i class="fas fa-microchip"></i> Autopilot</a></li>
+<li><a href="propulsion.html"><i class="fas fa-fire"></i> Propulsion</a></li>
+</ul>
+</aside>
+
+<main class="main-content">
+<div class="content-header">
+<h1>Aerospace Engineering</h1>
+<p class="hero-subtitle">Master drone technology, rocket science, and UAV systems</p>
+<div class="content-meta">
+<span><i class="fas fa-clock"></i> 35 hours</span>
+<span><i class="fas fa-signal"></i> Advanced</span>
+<span><i class="fas fa-users"></i> 12K+ learners</span>
+</div>
+</div>
+
+<div class="content-body">
+<div class="note-box success">
+<strong><i class="fas fa-graduation-cap"></i> Welcome to Aerospace Engineering!</strong>
+<p>Learn to design, build, and program drones, rockets, and unmanned aerial vehicles. From basic aerodynamics to advanced autopilot systems.</p>
+</div>
+
+<h2><i class="fas fa-sitemap"></i> Course Overview</h2>
+<div class="mindmap-container" id="aerospaceMindMap"></div>
+
+<h2>What You'll Learn</h2>
+<div class="course-grid">
+<div class="course-card" style="border:2px solid #3b82f6;">
+<div class="card-icon" style="color:#3b82f6;"><i class="fas fa-wind"></i></div>
+<h3>Aerodynamics</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>Lift, drag, and thrust</li>
+<li>Airfoil design</li>
+<li>CFD simulations</li>
+<li>Wind tunnel testing</li>
+</ul>
+</div>
+
+<div class="course-card" style="border:2px solid #10b981;">
+<div class="card-icon" style="color:#10b981;"><i class="fas fa-helicopter"></i></div>
+<h3>Drone Systems</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>Quadcopter mechanics</li>
+<li>ESC & motor control</li>
+<li>Battery management</li>
+<li>FPV systems</li>
+</ul>
+</div>
+
+<div class="course-card" style="border:2px solid #f59e0b;">
+<div class="card-icon" style="color:#f59e0b;"><i class="fas fa-microchip"></i></div>
+<h3>Flight Controllers</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>PID tuning</li>
+<li>Sensor fusion</li>
+<li>Betaflight/ArduPilot</li>
+<li>Custom firmware</li>
+</ul>
+</div>
+
+<div class="course-card" style="border:2px solid #ef4444;">
+<div class="card-icon" style="color:#ef4444;"><i class="fas fa-rocket"></i></div>
+<h3>Rocket Science</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>Propulsion systems</li>
+<li>Trajectory calculation</li>
+<li>Staging & recovery</li>
+<li>Model rocketry</li>
+</ul>
+</div>
+</div>
+
+<h2>Drone Thrust Calculator</h2>
+<div style="background:white; padding:30px; border-radius:12px; border:2px solid var(--border); margin:30px 0;">
+<h3 style="margin-bottom:20px;">Calculate Thrust-to-Weight Ratio</h3>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;">
+<div>
+<label style="display:block; margin-bottom:5px; font-weight:600;">Drone Weight (g):</label>
+<input type="number" id="droneWeight" value="1500" style="width:100%; padding:10px; border:1px solid #ccc; border-radius:4px;">
+</div>
+<div>
+<label style="display:block; margin-bottom:5px; font-weight:600;">Motors:</label>
+<select id="motorCount" style="width:100%; padding:10px; border:1px solid #ccc; border-radius:4px;">
+<option value="4">Quadcopter (4)</option>
+<option value="6">Hexacopter (6)</option>
+<option value="8">Octocopter (8)</option>
+</select>
+</div>
+<div>
+<label style="display:block; margin-bottom:5px; font-weight:600;">Thrust per Motor (g):</label>
+<input type="number" id="thrustPerMotor" value="800" style="width:100%; padding:10px; border:1px solid #ccc; border-radius:4px;">
+</div>
+</div>
+<button onclick="calculateDrone()" style="padding:12px 30px; background:#10b981; color:white; border:none; border-radius:6px; cursor:pointer; font-weight:600;">
+<i class="fas fa-calculator"></i> Calculate
+</button>
+<div id="droneResults" style="margin-top:20px;"></div>
+</div>
+
+<div class="cheat-sheet">
+<h3><i class="fas fa-bookmark"></i> Drone Quick Reference</h3>
+<div class="cheat-grid">
+<div class="cheat-item">
+<strong>Thrust-to-Weight</strong><br>
+Minimum: 2:1<br>
+Racing: 4:1+<br>
+<code>TWR = Thrust / Weight</code>
+</div>
+<div class="cheat-item">
+<strong>Battery (LiPo)</strong><br>
+3S: 11.1V<br>
+4S: 14.8V<br>
+6S: 22.2V
+</div>
+<div class="cheat-item">
+<strong>Motor KV</strong><br>
+Low (1000-1500): Lift<br>
+High (2300+): Racing<br>
+<code>RPM = KV × Voltage</code>
+</div>
+<div class="cheat-item">
+<strong>Flight Modes</strong><br>
+Stabilize: Manual<br>
+Alt Hold: Auto altitude<br>
+Auto: Waypoints
+</div>
+</div>
+</div>
+
+<div class="lesson-navigation">
+<a href="../index.html" class="nav-btn prev"><i class="fas fa-arrow-left"></i> Home</a>
+<a href="aerodynamics.html" class="nav-btn next">Next: Aerodynamics <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+</main>
+
+<aside class="right-sidebar">
+<div class="sidebar-section">
+<h3>Popular Topics</h3>
+<div class="related-links">
+<a href="drone-design.html">Build a Drone</a>
+<a href="flight-dynamics.html">Flight Dynamics</a>
+<a href="autopilot.html">Autopilot Systems</a>
+</div>
+</div>
+</aside>
+</div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/mindmap.js"></script>
+<script>
+const aerospaceData = {
+id: 'root',
+title: 'Aerospace',
+children: [
+{
+id: 'drones',
+title: 'Drones/UAVs',
+children: [
+{ id: 'quad', title: 'Quadcopters' },
+{ id: 'fixed', title: 'Fixed-Wing' },
+{ id: 'vtol', title: 'VTOL' }
+]
+},
+{
+id: 'control',
+title: 'Flight Control',
+children: [
+{ id: 'fc', title: 'Flight Controller' },
+{ id: 'pid', title: 'PID Tuning' },
+{ id: 'sensors', title: 'IMU/GPS' }
+]
+},
+{
+id: 'propulsion',
+title: 'Propulsion',
+children: [
+{ id: 'motors', title: 'Motors' },
+{ id: 'esc', title: 'ESCs' },
+{ id: 'props', title: 'Propellers' }
+]
+},
+{
+id: 'rockets',
+title: 'Rockets',
+children: [
+{ id: 'solid', title: 'Solid Fuel' },
+{ id: 'liquid', title: 'Liquid Fuel' },
+{ id: 'recovery', title: 'Recovery' }
+]
+}
+]
+};
+
+initMindMap('aerospaceMindMap', aerospaceData);
+
+function calculateDrone() {
+const weight = parseFloat(document.getElementById('droneWeight').value);
+const motorCount = parseInt(document.getElementById('motorCount').value);
+const thrustPerMotor = parseFloat(document.getElementById('thrustPerMotor').value);
+
+const totalThrust = motorCount * thrustPerMotor;
+const twr = totalThrust / weight;
+
+let performance = '';
+if (twr < 2) performance = '❌ Insufficient';
+else if (twr < 3) performance = '⚠️ Adequate';
+else if (twr < 4) performance = '✅ Good';
+else performance = '🚀 Excellent';
+
+document.getElementById('droneResults').innerHTML = `
+<div style="background:#f0fdf4; border:2px solid #10b981; border-radius:8px; padding:20px;">
+<h4 style="color:#059669; margin-bottom:15px;">📊 Results</h4>
+<p><strong>Total Thrust:</strong> ${totalThrust}g</p>
+<p><strong>Thrust-to-Weight:</strong> ${twr.toFixed(2)}:1</p>
+<p><strong>Performance:</strong> ${performance}</p>
+</div>
+`;
+}
+</script>
+</body>
+</html>

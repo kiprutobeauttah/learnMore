@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robotics Engineering - LearnMORE</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/course.css">
+<link rel="stylesheet" href="../assets/css/learning.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="top-nav">
+<div class="nav-container">
+<div class="logo">
+<a href="../index.html"><i class="fas fa-graduation-cap"></i> <span class="logo-text">Learn<strong>MORE</strong></span></a>
+</div>
+<div class="nav-links">
+<a href="../robotics/index.html"><i class="fas fa-robot"></i> Robotics</a>
+<a href="../iot/index.html"><i class="fas fa-wifi"></i> IoT</a>
+<a href="../aerospace/index.html"><i class="fas fa-rocket"></i> Aerospace</a>
+<a href="../mobile-dev/index.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+</div>
+</div>
+</nav>
+
+<div class="course-layout">
+<aside class="left-sidebar">
+<div class="sidebar-header">
+<h2><i class="fas fa-robot"></i> Robotics</h2>
+<p>Build Intelligent Machines</p>
+</div>
+<ul class="sidebar-menu">
+<li><a href="index.html" class="active"><i class="fas fa-home"></i> Introduction</a></li>
+<li><a href="sensors.html"><i class="fas fa-sensor"></i> Sensors</a></li>
+<li><a href="actuators.html"><i class="fas fa-cog"></i> Actuators</a></li>
+<li><a href="kinematics.html"><i class="fas fa-project-diagram"></i> Kinematics</a></li>
+<li><a href="control-systems.html"><i class="fas fa-sliders-h"></i> Control Systems</a></li>
+<li><a href="vision.html"><i class="fas fa-eye"></i> Computer Vision</a></li>
+<li><a href="navigation.html"><i class="fas fa-map-marked-alt"></i> Navigation</a></li>
+<li><a href="ros.html"><i class="fas fa-network-wired"></i> ROS</a></li>
+</ul>
+</aside>
+
+<main class="main-content">
+<div class="content-header">
+<h1>Robotics Engineering</h1>
+<p class="hero-subtitle">Master the art of building intelligent autonomous robots</p>
+<div class="content-meta">
+<span><i class="fas fa-clock"></i> 40 hours</span>
+<span><i class="fas fa-signal"></i> Advanced</span>
+<span><i class="fas fa-users"></i> 15K+ learners</span>
+</div>
+</div>
+
+<div class="content-body">
+<div class="note-box success">
+<strong><i class="fas fa-graduation-cap"></i> Welcome to Robotics Engineering!</strong>
+<p>Learn to design, build, and program autonomous robots from scratch. This comprehensive course covers everything from basic mechanics to advanced AI and computer vision.</p>
+</div>
+
+<h2><i class="fas fa-sitemap"></i> Course Overview Mind Map</h2>
+<div class="mindmap-container" id="roboticsMindMap"></div>
+
+<h2><i class="fas fa-list-check"></i> What You'll Learn</h2>
+<div class="course-grid">
+<div class="course-card" style="border:2px solid #8b5cf6;">
+<div class="card-icon" style="color:#8b5cf6;"><i class="fas fa-sensor"></i></div>
+<h3>Sensors & Perception</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>Ultrasonic & IR sensors</li>
+<li>IMU & GPS integration</li>
+<li>LIDAR mapping</li>
+<li>Camera vision systems</li>
+</ul>
+</div>
+
+<div class="course-card" style="border:2px solid #3b82f6;">
+<div class="card-icon" style="color:#3b82f6;"><i class="fas fa-cog"></i></div>
+<h3>Actuators & Motion</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>DC & Servo motors</li>
+<li>Stepper motor control</li>
+<li>Pneumatics & hydraulics</li>
+<li>Gripper mechanisms</li>
+</ul>
+</div>
+
+<div class="course-card" style="border:2px solid #10b981;">
+<div class="card-icon" style="color:#10b981;"><i class="fas fa-project-diagram"></i></div>
+<h3>Kinematics</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>Forward kinematics</li>
+<li>Inverse kinematics</li>
+<li>Trajectory planning</li>
+<li>Motion control</li>
+</ul>
+</div>
+
+<div class="course-card" style="border:2px solid #f59e0b;">
+<div class="card-icon" style="color:#f59e0b;"><i class="fas fa-brain"></i></div>
+<h3>AI & Autonomy</h3>
+<ul style="text-align:left; margin-top:15px;">
+<li>Path planning algorithms</li>
+<li>SLAM navigation</li>
+<li>Machine learning</li>
+<li>Computer vision</li>
+</ul>
+</div>
+</div>
+
+<h2><i class="fas fa-code"></i> Example: Simple Line Following Robot</h2>
+<div class="example-box">
+<div class="example-header">
+<h4>Arduino Line Follower Code</h4>
+<button class="btn-try">Try it Yourself »</button>
+</div>
+<div class="code-block"><span class="comment">// Line Following Robot with IR Sensors</span>
+<span class="keyword">const int</span> leftSensor = <span class="number">2</span>;
+<span class="keyword">const int</span> rightSensor = <span class="number">3</span>;
+<span class="keyword">const int</span> leftMotor = <span class="number">9</span>;
+<span class="keyword">const int</span> rightMotor = <span class="number">10</span>;
+
+<span class="keyword">void</span> <span class="function">setup</span>() {
+  pinMode(leftSensor, INPUT);
+  pinMode(rightSensor, INPUT);
+  pinMode(leftMotor, OUTPUT);
+  pinMode(rightMotor, OUTPUT);
+}
+
+<span class="keyword">void</span> <span class="function">loop</span>() {
+  <span class="keyword">int</span> left = digitalRead(leftSensor);
+  <span class="keyword">int</span> right = digitalRead(rightSensor);
+  
+  <span class="keyword">if</span> (left == HIGH && right == HIGH) {
+    <span class="comment">// Both on line - move forward</span>
+    analogWrite(leftMotor, <span class="number">200</span>);
+    analogWrite(rightMotor, <span class="number">200</span>);
+  }
+  <span class="keyword">else if</span> (left == LOW && right == HIGH) {
+    <span class="comment">// Turn left</span>
+    analogWrite(leftMotor, <span class="number">100</span>);
+    analogWrite(rightMotor, <span class="number">200</span>);
+  }
+  <span class="keyword">else if</span> (left == HIGH && right == LOW) {
+    <span class="comment">// Turn right</span>
+    analogWrite(leftMotor, <span class="number">200</span>);
+    analogWrite(rightMotor, <span class="number">100</span>);
+  }
+  <span class="keyword">else</span> {
+    <span class="comment">// Stop</span>
+    analogWrite(leftMotor, <span class="number">0</span>);
+    analogWrite(rightMotor, <span class="number">0</span>);
+  }
+}</div>
+</div>
+
+<h2><i class="fas fa-project-diagram"></i> Robot Architecture</h2>
+<div class="interactive-diagram">
+<svg class="diagram-svg" viewBox="0 0 800 500">
+<!-- Brain/Controller -->
+<rect x="325" y="200" width="150" height="100" fill="#8b5cf6" rx="10" class="diagram-hotspot" data-tooltip="Microcontroller - Robot Brain"/>
+<text x="400" y="255" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Controller</text>
+
+<!-- Sensors -->
+<circle cx="150" cy="250" r="40" fill="#3b82f6" class="diagram-hotspot" data-tooltip="Sensors - Eyes & Ears"/>
+<text x="150" y="260" text-anchor="middle" fill="white" font-weight="bold">Sensors</text>
+
+<!-- Actuators -->
+<circle cx="650" cy="250" r="40" fill="#10b981" class="diagram-hotspot" data-tooltip="Actuators - Motors & Servos"/>
+<text x="650" y="260" text-anchor="middle" fill="white" font-weight="bold">Motors</text>
+
+<!-- Power -->
+<rect x="350" y="380" width="100" height="60" fill="#ef4444" rx="5" class="diagram-hotspot" data-tooltip="Battery - Power Source"/>
+<text x="400" y="415" text-anchor="middle" fill="white" font-weight="bold">Battery</text>
+
+<!-- Connections -->
+<line x1="190" y1="250" x2="325" y2="250" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="475" y1="250" x2="610" y2="250" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="400" y1="300" x2="400" y2="380" stroke="#333" stroke-width="3"/>
+
+<!-- Arrow marker -->
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#333" />
+</marker>
+</defs>
+
+<text x="400" y="50" text-anchor="middle" font-size="24" font-weight="bold">Robot System Architecture</text>
+</svg>
+<div class="diagram-tooltip" id="diagramTooltip"></div>
+</div>
+
+<div class="cheat-sheet">
+<h3><i class="fas fa-bookmark"></i> Robotics Quick Reference</h3>
+<div class="cheat-grid">
+<div class="cheat-item">
+<strong>Motor Types</strong><br>
+DC: Simple speed control<br>
+Servo: Precise angle control<br>
+Stepper: Accurate positioning
+</div>
+<div class="cheat-item">
+<strong>Sensor Types</strong><br>
+Ultrasonic: Distance (2-400cm)<br>
+IR: Line detection<br>
+IMU: Orientation & motion
+</div>
+<div class="cheat-item">
+<strong>Control Methods</strong><br>
+PID: Smooth control<br>
+Bang-bang: On/off control<br>
+Fuzzy: Adaptive control
+</div>
+<div class="cheat-item">
+<strong>Communication</strong><br>
+I2C: Multiple devices<br>
+SPI: High-speed data<br>
+UART: Serial communication
+</div>
+</div>
+</div>
+
+<div class="lesson-navigation">
+<a href="../index.html" class="nav-btn prev"><i class="fas fa-arrow-left"></i> Home</a>
+<a href="sensors.html" class="nav-btn next">Next: Sensors <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+</main>
+
+<aside class="right-sidebar">
+<div class="sidebar-section">
+<h3>Popular Topics</h3>
+<div class="related-links">
+<a href="sensors.html">Robot Sensors</a>
+<a href="kinematics.html">Kinematics</a>
+<a href="ros.html">ROS Tutorial</a>
+</div>
+</div>
+</aside>
+</div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/mindmap.js"></script>
+<script>
+const roboticsData = {
+id: 'root',
+title: 'Robotics',
+children: [
+{
+id: 'perception',
+title: 'Perception',
+children: [
+{ id: 'sensors', title: 'Sensors' },
+{ id: 'vision', title: 'Vision' },
+{ id: 'lidar', title: 'LIDAR' }
+]
+},
+{
+id: 'control',
+title: 'Control',
+children: [
+{ id: 'pid', title: 'PID Control' },
+{ id: 'kinematics', title: 'Kinematics' },
+{ id: 'planning', title: 'Path Planning' }
+]
+},
+{
+id: 'actuation',
+title: 'Actuation',
+children: [
+{ id: 'motors', title: 'Motors' },
+{ id: 'servos', title: 'Servos' },
+{ id: 'grippers', title: 'Grippers' }
+]
+},
+{
+id: 'intelligence',
+title: 'Intelligence',
+children: [
+{ id: 'ai', title: 'AI/ML' },
+{ id: 'slam', title: 'SLAM' },
+{ id: 'ros', title: 'ROS' }
+]
+}
+]
+};
+
+initMindMap('roboticsMindMap', roboticsData);
+
+// Diagram tooltips
+document.querySelectorAll('.diagram-hotspot').forEach(el => {
+el.addEventListener('mouseenter', (e) => {
+const tooltip = document.getElementById('diagramTooltip');
+tooltip.textContent = el.dataset.tooltip;
+tooltip.classList.add('show');
+});
+el.addEventListener('mousemove', (e) => {
+const tooltip = document.getElementById('diagramTooltip');
+tooltip.style.left = e.pageX + 15 + 'px';
+tooltip.style.top = e.pageY + 15 + 'px';
+});
+el.addEventListener('mouseleave', () => {
+document.getElementById('diagramTooltip').classList.remove('show');
+});
+});
+</script>
+</body>
+</html>
